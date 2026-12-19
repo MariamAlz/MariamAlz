@@ -1,0 +1,1082 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08121c">
+<title>The Tic Tac encounter · Nimitz investigation</title>
+<meta name="description" content="Review the 2004 Nimitz sighting, inspect the Navy footage and test the competing explanations.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='18' stroke='%235ae7ce' fill='%2309111a' stroke-width='3'/%3E%3Cpath d='M20 20L34 6' stroke='%235ae7ce' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Inter:wght@400;700&family=Space+Grotesk:wght@700&display=swap">
+<style>
+
+
+
+:root{color-scheme:dark;--bg:#080f17;--card:#101b27;--line:#263744;--text:#f2f6fa;--muted:#a1b3c3;--body:#bfceda;--teal:#61ebd4;--amber:#f2bc78;--mono:"DM Mono",monospace;--display:"Space Grotesk",Inter,Arial,sans-serif;--pad:clamp(20px,2.05vw,32px);--top:74px}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;font:1rem/1.59 Inter,Arial,sans-serif;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+button,input,select{font:inherit;color:inherit;accent-color:var(--teal)}
+a{color:inherit;text-decoration:none}
+button,select{cursor:pointer}
+button{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:none;border:0;padding:0;line-height:1.4}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:2px solid var(--teal);outline-offset:4px}
+main:focus{outline:0}
+::selection{background:#295562;color:white}
+.wrap{width:min(1280px,91%);margin-inline:auto}
+header{z-index:10;position:sticky;top:0;background:#09121bf7;border-bottom:1px solid #23323f;backdrop-filter:blur(12px)}
+.bar,.brand,nav,.btn,.kicker,.heroActions,.state,.cardHead,h2,.row,.playrow,.action,.strip,footer>div,.lab,.check,.sectionTitle,.mapInfo{display:flex;align-items:center}
+.bar{min-height:var(--top);justify-content:space-between;gap:25px}
+.brand{font:700 1.32rem var(--display);letter-spacing:.12em;gap:11px}
+.brand svg,.icon{color:var(--teal)}
+nav{align-self:stretch;gap:clamp(18px,3vw,44px)}
+nav a{color:var(--body);font-size:.9375rem;display:flex;align-items:center;position:relative}
+nav a[aria-current]{color:var(--teal)}
+nav a[aria-current]:after{content:'';background:var(--teal);position:absolute;height:2px;bottom:0;width:100%}
+nav a:hover,.plain:hover,footer a:hover{color:var(--teal)}
+.btn{font-size:.91rem;line-height:1.3;font-weight:700;border-radius:8px;padding:12px 17px;border:1px solid #39505f;gap:9px;justify-content:center;transition:.18s;background:#13212c;white-space:nowrap}
+.btn:hover,.ic:hover,.square:hover{background:#203744;color:white;border-color:var(--teal)}
+.btn .icon,.ic .icon,.play .icon,.square .icon{color:inherit}
+.shareBtn{font-size:.89rem;padding:10px 16px;background:#0d1b26}
+.shareBtn .icon{color:var(--teal)}
+.icon{width:20px;height:20px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.icon svg{width:100%;height:100%;display:block}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:#0c1926;border-bottom:1px solid var(--line)}
+.heroInner{position:relative;min-height:320px;padding:45px 0;display:flex;align-items:center}
+.heroCopy{width:58%}
+.kicker,em,.meta,.hud,.state,.mapInfo,.region,.distance,.baja{font-family:var(--mono);font-size:.8rem;letter-spacing:.065em;font-weight:400;font-style:normal}
+.kicker,em{color:var(--teal)}
+.kicker{gap:12px;letter-spacing:.1em}
+b{font-weight:400;opacity:.56}
+.tealline{width:26px;height:2px;background:var(--teal)}
+h1,h2,h3,p{margin:0}
+h1{font:700 clamp(2.1rem,4.3vw,4.1rem)/1.08 var(--display);letter-spacing:-.055em;margin:14px 0}
+h2{font:700 1.44rem/1.22 var(--display);letter-spacing:-.028em;gap:11px}
+h2 .icon{width:22px;height:22px}
+h3{font:700 1.12rem/1.32 var(--display);letter-spacing:-.016em}
+p{color:var(--body)}
+.hero p{max-width:530px;color:#d1dde9;line-height:1.55;font-size:1.06rem;letter-spacing:-.015em}
+.heroActions{gap:22px;margin-top:26px}
+.prime{color:#09231f;background:var(--teal);border-color:var(--teal);padding:13px 19px}
+.prime:hover{background:#93ffec;color:#031b16}
+.state{color:var(--amber);font-size:.875rem;gap:9px;letter-spacing:.015em}
+.state span{width:8px;height:8px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 4px #f2bc7819}
+.map{position:absolute;inset:0;z-index:-1;overflow:hidden;background:#0b1825}
+.map:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#0b1825 0%,#0b1825f7 25%,#0b1825da 36%,#0b182564 51%,transparent 63%),linear-gradient(0deg,#060e18aa 0%,transparent 27%,transparent 80%,#05121d20 100%)}
+.mapart{position:absolute;top:50%;right:calc((100% - min(100%,1500px)) * .5);width:min(91%,1350px);min-width:788px;aspect-ratio:2/1;transform:translateY(-48%);background:url("pacific.webp") center/100% 100%;isolation:isolate}
+.mark{position:absolute;inset:0;width:100%;height:100%}
+.mapart span{position:absolute;white-space:nowrap;text-shadow:0 1px 5px #06111c,0 0 7px #06111c}
+.sd{top:29.55%;left:83%;transform:translate(12px,-69%);font-size:.96rem;font-weight:700}
+.baja{top:50%;left:86%;transform:rotate(67deg);color:#dde6e9;font-size:.78rem}
+.region{top:58.82%;right:32.5%;color:var(--teal);transform:translate(-31px,-50%);background:#071925f5;border:1px solid #32766fbf;padding:5px 10px;border-radius:5px;letter-spacing:.02em;font-size:.88rem}
+.distance{top:44%;left:75.3%;transform:translate(-61%,-120%) rotate(-43deg);color:#c4e8eb;letter-spacing:0}
+.mapInfo{position:absolute;bottom:18px;right:0;gap:7px;background:#06121ddd;font-size:.78rem;letter-spacing:0;color:#c5d6df;border:1px solid #3b555f;border-radius:6px;padding:7px 11px}
+.mapInfo .icon{width:16px;height:16px}
+.mapInfo:hover{border-color:var(--teal)}
+.content{padding-top:30px;min-height:70vh}
+.pair,.three,.sources,.cases,.verdict{display:grid;gap:22px;grid-template-columns:minmax(0,1.38fr) minmax(0,1fr)}
+#workspace{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);align-items:start}
+.even,.sources{grid-template-columns:repeat(2,minmax(0,1fr))}
+.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gap{margin-top:22px}
+.card,details,dialog{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.cardHead,.strip{padding:0 23px;min-height:63px;gap:10px;justify-content:space-between;border-bottom:1px solid var(--line)}
+.cardHead h2{font-size:1.23rem}
+.meta,small,footer{color:var(--muted)}
+.meta{letter-spacing:.03em;font-size:.78rem;white-space:nowrap}
+.stage{background:#020405;position:relative;display:grid;place-items:center;overflow:hidden;isolation:isolate;aspect-ratio:1.92}
+.stage video,.stage>img{position:absolute;display:block;width:100%;height:100%;object-fit:contain;transform:scale(var(--mag,1));transform-origin:var(--ox,50%) var(--oy,50%);z-index:-1}
+.stage video{background:none}
+#playarea{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.corners{position:absolute;inset:15px;pointer-events:none;opacity:.56;--l:linear-gradient(#78909e,#78909e);background:var(--l) top left,var(--l) top right,var(--l) bottom left,var(--l) bottom right,var(--l) top left,var(--l) top right,var(--l) bottom left,var(--l) bottom right;background-repeat:no-repeat;background-size:13px 1px,13px 1px,13px 1px,13px 1px,1px 13px,1px 13px,1px 13px,1px 13px}
+.hud{position:absolute;color:#c2d3da;letter-spacing:.03em;font-size:.75rem;padding:3px 6px;border-radius:3px;left:20px;background:#050c14be}
+.upper{top:20px}
+.lower{bottom:20px}
+.square{position:absolute;z-index:2;right:22px;bottom:22px;width:36px;height:36px;border-radius:6px;background:#101921cc;color:#edf6fa}
+.deck{padding:12px 21px 14px;background:#0e1822}
+input[type=range]{display:block;margin:0;width:100%;height:25px;appearance:none;background:transparent;cursor:pointer;--track:linear-gradient(to right,var(--teal) 0 var(--progress,0%),#354754 var(--progress,0%) 100%)}
+input[type=range]::-webkit-slider-runnable-track{height:4px;background:var(--track);border-radius:3px}
+input[type=range]::-moz-range-track{height:4px;background:var(--track);border-radius:3px}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:13px;height:13px;background:var(--teal);border-radius:50%;margin-top:-4.5px}
+input[type=range]::-moz-range-thumb{width:13px;height:13px;background:var(--teal);border:none;border-radius:50%}
+.playrow{gap:5px;margin-top:4px}
+.ic,.play{padding:7px;border-radius:6px;min-height:36px;min-width:33px;color:#e1ebf3}
+.play{background:var(--teal);color:#04161b;width:38px;height:38px;margin-right:7px;border-radius:50%}
+.play:hover{background:#a5ffee}
+.time,.playrow select,#mag{font: .82rem var(--mono)}
+.time{margin-left:6px;white-space:nowrap}
+.time span+span{color:var(--muted)}
+.spacer{flex:1}
+select{padding:7px 21px 7px 8px;border-radius:6px;border:1px solid var(--line);appearance:none;background:#152431 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='6' viewBox='0 0 11 6'%3E%3Cpath d='m1 1 4.5 4L10 1' fill='none' stroke='%23c8dfed' stroke-width='1.5'/%3E%3C/svg%3E") right 7px center no-repeat}
+#mag{gap:4px}
+#playerError{padding:12px 22px}
+.strip{min-height:54px;border-top:1px solid var(--line);border-bottom:0}
+.action,.plain{font-size:.902rem;gap:7px;color:var(--teal);font-weight:700;display:inline-flex}
+.action:hover{text-decoration:underline;text-underline-offset:4px}
+.action .icon{width:17px;height:17px}
+.plain{font-weight:400;color:var(--body);text-align:left}
+.player.big{position:fixed;z-index:30;inset:0;display:flex;flex-direction:column;border-radius:0}
+.big .stage{flex:1;aspect-ratio:auto}
+.big .strip{display:none}
+.big .deck{padding-bottom:max(20px,env(safe-area-inset-bottom))}
+.timeline{padding:20px var(--pad) 23px}
+.timeline>div{position:relative;border-left:1px solid #32515b;margin-left:5px;padding:0 0 18px 23px}
+.timeline>div:last-child{border-color:transparent;padding-bottom:0}
+.timeline>div:before{content:'';position:absolute;width:8px;height:8px;background:var(--teal);border-radius:50%;border:3px solid var(--card);outline:1px solid #3b706d;top:3px;left:-7.5px}
+.timeline>div:nth-child(3):before{background:var(--amber);outline-color:#725641}
+.timeline em{font-size:.75rem}
+em{display:block;font-size:.8rem;letter-spacing:.08em}
+.amber{color:var(--amber)}
+.timeline h3{font-size:1.07rem;margin:4px 0}
+.timeline p{font-size:.99rem;line-height:1.48;letter-spacing:-.01em}
+.cite{font:400 .76rem var(--mono);color:var(--teal);vertical-align:.14em;white-space:nowrap;padding:1px 2px}
+.cite:hover{text-decoration:underline}
+.pad{padding:var(--pad)}
+.pad p,.pad .action,.pad h3,.pad h2,.lead,.pad .row:not(:first-child){margin-top:14px}
+.pad h2:first-child,.pad p:first-child,.pad .row h2,.pad .row .action{margin-top:0}
+.pad strong{color:var(--text)}
+.sectionTitle{margin:40px 0 20px;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.sectionTitle h2{font-size:clamp(1.55rem,2.6vw,2.1rem);margin-top:7px}
+.content>section>h1{font-size:clamp(2.15rem,3.6vw,3.4rem)}
+.content>section>.kicker{margin-top:10px}
+.lead{max-width:810px;font-size:1.035rem;margin-bottom:23px}
+small{display:block;font-size:.88rem;line-height:1.45}
+.row{gap:13px;flex-wrap:wrap}
+.apart{justify-content:space-between}
+.chain{display:grid;grid-template-columns:1fr 1fr 1fr 1fr 1fr;align-items:center;gap:12px;padding:24px 0 10px}
+.chain>div{text-align:center;background:#0b1621;padding:18px;border-radius:8px;border:1px solid var(--line)}
+.chain .icon{display:flex;width:28px;height:28px;margin:0 auto 10px}
+.chain>span{position:relative;text-align:center;font-size:.88rem;color:var(--amber)}
+.chain>span:before{content:'';border-bottom:1px dashed #a08a6a;display:block;margin:10px 0}
+#jumpList button{display:flex;justify-content:flex-start;align-items:center;text-align:left;width:100%;border-top:1px solid var(--line);padding:15px 20px;gap:14px;transition:.2s}
+#jumpList button.active,#jumpList button:hover,.caseBtn:hover,.caseBtn[aria-pressed=true]{background:#162e37}
+#jumpList img{width:87px;border-radius:5px;object-fit:cover;aspect-ratio:1.4}
+#jumpList strong{display:block;font-size:.95rem}
+#jumpList small{font: .79rem var(--mono);color:var(--teal);margin-bottom:4px}
+.compare{padding:17px;display:block;text-align:left}
+.compare canvas,.cropBox canvas{width:100%;display:block;border-radius:5px;background:black}
+.compare .row{margin-top:12px;gap:6px;font-size:.91rem}
+.compare strong{color:var(--teal);font-family:var(--mono);font-weight:400}
+.compare:hover{border-color:var(--teal)}
+.chart{max-width:100%;display:block;width:100%;overflow:visible;margin:14px 0}
+.chart text{fill:var(--muted);font:14px var(--mono)}
+.legend,.stats{display:flex;gap:10px 20px;flex-wrap:wrap;font-size:.84rem;margin-top:18px}
+.legend span{display:flex;gap:7px;align-items:center;color:var(--body)}
+.legend span:before{content:"";width:9px;height:9px;border-radius:50%;background:#fff}
+.legend span+span:before{width:19px;height:3px;border-radius:2px;background:var(--teal)}
+.legend span:nth-child(3):before,.tripLegend span:first-child:before{background:var(--amber);width:19px;height:3px;border-radius:2px}
+.tripLegend{justify-content:center}
+.stats{justify-content:space-between;border-top:1px solid var(--line);padding:17px 0;margin-bottom:2px;gap:11px}
+.stats strong{display:block;font:700 1.5rem var(--display);margin-top:6px;letter-spacing:-.03em}
+.stats>div:first-child strong{color:var(--teal)}
+.lab{justify-content:space-between;gap:6px;margin:22px 0 7px;font-size:.96rem}
+output{font:1rem var(--mono);color:var(--teal)}
+.check{gap:10px;margin-top:18px;cursor:pointer;font-size:.94rem}
+.check input{min-width:17px;height:17px;margin:0}
+.insight{padding:17px 19px;background:#0b2429;border-left:3px solid #408f84;border-radius:4px}
+.pad .insight{margin:22px 0 10px;color:#d1f0ea}
+details{margin-top:16px}
+details p{margin:0 0 18px;padding:0 var(--pad)}
+summary{padding:19px var(--pad);font-weight:700;cursor:pointer}
+summary:hover{color:var(--teal)}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+fieldset:disabled{opacity:.45}
+.selectLine{display:flex;margin-top:20px;gap:4px;background:#08131d;padding:5px;border-radius:9px}
+.selectLine button{font-size:.93rem;flex:1;padding:9px 3px;color:var(--body);border-radius:6px}
+.selectLine button[aria-pressed=true]{color:var(--teal);background:#1d3640;box-shadow:inset 0 0 0 1px #2e5158}
+.distanceLine{position:relative;margin:34px 10px 12px;border-top:2px dashed #477081}
+.distanceLine>*{width:13px;height:13px;border:2px solid var(--teal);background:var(--card);border-radius:50%;position:absolute;left:0;top:-1px;transform:translate(-50%,-50%)}
+.distanceLine>span:last-child{left:100%}
+.distanceLine var{background:var(--teal);box-shadow:0 0 16px #46e9dac2;width:9px;height:9px;left:50%}
+.distanceLine.off{border-color:transparent}
+.ends small{font-size:.8rem}
+#tripSpeed{font:700 clamp(2.1rem,4vw,3.6rem) var(--display);letter-spacing:-.05em;color:var(--teal);margin-top:26px}
+#tripSub{color:var(--body)}
+#noTrip{padding:50px 0}
+#tripExplain{font-size:.95rem}
+.cropBox{overflow:hidden;border-radius:7px}
+.verdict{grid-template-columns:1.55fr 1fr;gap:0}
+.verdict h2{font-size:clamp(1.55rem,2.3vw,2.1rem)}
+.idpic{min-height:230px;position:relative;overflow:hidden;background:#333}
+.idpic canvas{width:100%;height:100%;display:block;position:absolute;object-fit:cover}
+.idpic span{bottom:20px}
+.cases{grid-template-columns:minmax(240px,31%) 1fr;gap:0}
+#caseList{background:#0b1520;border-right:1px solid var(--line)}
+.caseBtn{display:flex;justify-content:flex-start;text-align:left;width:100%;padding:19px var(--pad);border-bottom:1px solid var(--line);border-radius:0;color:var(--body);min-height:66px}
+.caseBtn:last-child{border-bottom:none}
+.caseBtn[aria-pressed=true]{box-shadow:inset 3px 0 var(--teal);color:var(--teal);font-weight:700}
+#caseInfo h3{margin:20px 0 5px;color:#e1edf4}
+#caseInfo p{margin-top:2px}
+#caseInfo h2{font-size:1.7rem}
+.sources{margin-top:22px}
+.sources .card:target,.sources .card:focus{outline:1px solid var(--teal)}
+.sources .card{scroll-margin-top:calc(var(--top) + 18px)}
+.sources a{color:var(--teal);text-decoration:underline;text-underline-offset:4px;font-size:.94rem;display:inline-block;margin-top:14px}
+.sources small{margin-top:8px}
+code,pre{white-space:pre-wrap;overflow-wrap:anywhere;font: .815rem/1.65 var(--mono);color:var(--muted);display:block;padding:15px;border-radius:6px;background:#08131d;margin-top:12px}
+pre{margin:0 var(--pad) 24px}
+footer{margin-top:48px;border-top:1px solid var(--line);font-size:.84rem}
+footer>div{justify-content:space-between;padding:25px 0 32px;gap:10px;flex-wrap:wrap}
+dialog{padding:0;width:min(520px,93%);color:var(--text);margin:auto;max-height:90vh;overflow:auto}
+dialog::backdrop{background:#030911cf;backdrop-filter:blur(5px)}
+dialog .cardHead{position:sticky;top:0;background:var(--card);z-index:1}
+.dialogOpt{display:flex;align-items:center;gap:15px;border:1px solid var(--line);padding:17px;border-radius:9px;background:#0b1520;margin-top:14px;justify-content:flex-start;width:100%;text-align:left}
+.dialogOpt:hover{border-color:var(--teal)}
+.dialogOpt strong{display:block;margin-bottom:4px}
+.dialogOpt .icon{width:26px;height:26px}
+#shareStatus{margin-top:14px}
+@media(min-width:1501px){.map{max-width:1790px;margin:auto;mask-image:linear-gradient(90deg,transparent,#000 14%,#000 91%,transparent)}.mapart{right:0}}
+@media(max-width:1100px){.wrap{width:93%}.pair,#workspace{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px}.timeline{padding:17px}.timeline>div{padding:0 0 14px 17px}.timeline p{font-size:.955rem}.heroCopy{width:54%}.hero p{max-width:440px}.region{transform:translate(-24px,-50%)}.stage{aspect-ratio:1.47}.cardHead{padding-inline:17px}.cardHead h2{font-size:1.13rem}.strip{padding-inline:16px;gap:6px;flex-wrap:wrap}.chain{grid-template-columns:1.4fr 1fr 1.4fr 1fr 1.4fr}.baja{left:83%}.time span+span,.lower{display:none}.legend{gap:8px 14px}.hud{left:14px}.bar{gap:14px}.brand{font-size:1.1rem;gap:7px}.three{gap:14px}}
+@media(max-width:880px){:root{--top:108px}.bar{flex-wrap:wrap;row-gap:0;padding-top:10px}.brand{font-size:1.22rem}.brand svg{width:34px;height:34px}.shareBtn{padding:9px 13px}nav{order:3;width:100%;height:50px;align-self:flex-end;justify-content:space-between;gap:0}nav a{font-size:.9rem}.heroInner{min-height:300px;padding:32px 0}.heroCopy{width:55%}.hero p{font-size:1rem}.hero h1{font-size:clamp(2rem,4.5vw,2.6rem)}.mapart{min-width:auto;width:750px;right:-38px}.region{right:auto;left:67.5%;transform:translate(-50%,34px)}.distance{left:76%}.mapInfo{bottom:9px}.sd{transform:translate(6px,-100%);font-size:.87rem}.map:after{background:linear-gradient(90deg,#0b1825 4%,#0b1825f2 27%,#0b1825aa 46%,transparent 67%)}.baja{display:none}.pair,#workspace,.three,.sources{grid-template-columns:1fr}.three{gap:13px}#compares{grid-template-columns:repeat(3,minmax(0,1fr))}.compare{padding:11px}.compare .row{font-size:.82rem}.stage{aspect-ratio:1.8}.timeline p{font-size:1rem}.timeline{padding:22px}.timeline>div{padding:0 0 20px 22px}.time span+span,.lower{display:inline}.verdict{grid-template-columns:1fr}.idpic{min-height:280px}.chain{grid-template-columns:1fr;gap:0}.chain>span{padding:14px 0}.chain>span:before{display:none}.cases{grid-template-columns:1fr}#caseList{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:12px;gap:8px}.caseBtn{border:1px solid var(--line);min-height:38px;padding:9px 13px;border-radius:6px;width:auto;font-size:.875rem}.caseBtn:last-child{border:1px solid var(--line)}.caseBtn[aria-pressed=true]{box-shadow:none;border-color:var(--teal)}}
+@media(max-width:700px){.wrap{width:91%}.heroInner{align-items:flex-start;padding:26px 0 188px}.heroCopy{width:100%}.hero h1{font-size:clamp(1.88rem,8.3vw,3rem);margin:11px 0}.hero p{max-width:500px;font-size:1rem;line-height:1.48}.heroActions{margin-top:18px;gap:17px}.prime{padding:12px 15px}.kicker{font-size:.765rem;gap:10px}.mapart{top:auto;bottom:-63px;transform:none;right:calc(16% - 95px);width:600px}.map:after{background:linear-gradient(180deg,#0b1825 0%,#0b1825 calc(100% - 210px),#0b18256b calc(100% - 152px),transparent calc(100% - 120px),#0b18254a 100%)}.mapInfo{right:auto;left:0;bottom:13px}.region{left:auto;right:32.5%;transform:translate(-23px,-50%);font-size:.8rem}.sd{transform:translate(7px,-4px);font-size:.83rem}.distance{font-size:.75rem}.content{padding-top:18px}.stage{aspect-ratio:1.44}.meta{font-size:.75rem}.cardHead{min-height:56px;padding:0 16px}.cardHead h2{font-size:1.1rem;gap:7px}.deck{padding:9px 11px 13px}.playrow{gap:1px}.time{font-size:.77rem;margin-left:5px}.play{width:34px;height:34px;min-height:34px;margin-right:3px}.ic{padding:6px;min-width:30px}.icon{width:18px;height:18px}.time span+span,.lower{display:none}.strip{padding:13px 14px}.strip .plain{font-size:.82rem}.strip .action{font-size:.865rem}.corners{inset:10px}.square{right:9px;bottom:10px;width:34px;height:34px}.upper{top:9px;left:9px}.sectionTitle{margin-top:32px}.hero .btn,.state{font-size:.88rem}.sources .card{scroll-margin-top:128px}.pad h2{font-size:1.32rem}.idpic{min-height:225px}#compares{grid-template-columns:1fr}.compare{padding:13px}.compare .row{font-size:.94rem}.chart text{font-size:18px}.stats strong{font-size:1.19rem}.stats small{font-size:.8rem}.chart{margin-bottom:20px}.meta b{display:none}.mapInfo{font-size:.75rem}.chain{margin-top:5px}.timeline{padding:18px}.timeline>div{padding-left:17px}.playrow select{width:62px}#mag{min-width:42px}.btn{white-space:normal}}
+@media(max-width:465px){nav a{font-size:clamp(.748rem,3.45vw,.875rem);letter-spacing:-.023em}.meta{font-size:.75rem;letter-spacing:-.03em}.cardHead{padding:0 13px;gap:5px}.cardHead .icon{width:18px;height:18px}.cardHead h2{font-size:1.03rem}.strip{justify-content:space-between}.strip .plain{font-size:.8rem}.strip .action .icon{display:none}.heroInner{padding-bottom:181px}.playrow select{width:58px;padding-left:5px}.time{margin-left:3px}#mag{gap:2px}.mapart{right:-42px}.stats{gap:7px}.timeline h3{font-size:1.05rem}.pad{padding:17px}.kicker{letter-spacing:.05em}}
+@media(max-width:376px){.meta{display:none}.heroActions{gap:11px}.state{font-size:.78rem}.playrow .ic{padding:4px}.playrow select{width:50px;padding-right:12px;background-position:right 2px center}#mag span{display:none}#mag{min-width:30px}.mapart{right:-39px}.hero h1{font-size:1.8rem}.shareBtn{padding:8px}.brand{font-size:1.04rem}.brand svg{height:30px;width:30px}.stats strong{font-size:1.04rem}.stats small{font-size:.745rem}}
+
+.prediction{margin-top:14px;align-self:center}
+table{width:100%;border-collapse:collapse;margin-bottom:13px;color:var(--body);font-family:var(--mono);font-size:.94rem}
+td,th{padding:12px 8px;text-align:right;border-bottom:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left}
+td:nth-last-child(2),th:nth-last-child(2){color:var(--amber)}
+td:last-child,th:last-child,td .plain{color:var(--teal)}
+td .plain{text-decoration:underline;text-underline-offset:4px;font-family:var(--mono)}
+th{font-family:Inter,sans-serif;font-size:.88rem}
+.smallnote{margin-top:10px}
+@media(max-width:450px){td,th{padding:11px 3px;font-size:.82rem}}
+[data-page]{scroll-margin-top:calc(var(--top) + 26px)}
+@media(max-width:700px){
+.sd{transform:translate(calc(-100% - 10px),-94%);font-size:.84rem}
+.mapInfo{bottom:8px}
+.heroInner{padding-bottom:190px}
+.map:after{background:linear-gradient(180deg,#0b1825 0%,#0b1825 calc(100% - 206px),#0b18254a calc(100% - 162px),transparent calc(100% - 140px),#0b18252e 100%)}
+}
+</style>
+</head><body>
+<header><div class="wrap bar">
+<a href="#overview" class="brand" aria-label="Nimitz overview"><svg viewBox="0 0 40 40" width="38" height="38" fill="none" stroke="currentColor"><circle cx="20" cy="20" r="16.8" stroke-width="1.8"/><circle cx="20" cy="20" r="10.4" stroke-width="1.5"/><path fill="currentColor" stroke="none" opacity=".23" d="M20 20L20 3A17 17 0 0 1 32 8Z"/><path d="M20 20L34 6" stroke-width="2.1" stroke-linecap="round"/><circle cx="20" cy="20" r="3.3" fill="currentColor"/><circle cx="11" cy="23" r="2" fill="currentColor" stroke="#09131c" stroke-width="1.1"/></svg>NIMITZ</a>
+<nav aria-label="Case sections"><a href="#overview">Overview</a><a href="#footage">Footage</a><a href="#physics">Physics</a><a href="#identification">Identification</a><a href="#sources">Sources</a></nav>
+<button class="btn shareBtn" data-share><i data-i="share"></i> Share case</button></div></header>
+<main tabindex="-1">
+<div id="overview" data-page>
+<section class="hero"><div class="map" role="img" aria-label="NOAA relief map of the coast. The training group was reported about 100 miles southwest of San Diego. The exact intercept location is uncertain.">
+<div class="mapart">
+<svg class="mark" viewBox="0 0 816 408" fill="none" aria-hidden="true">
+<defs><radialGradient id="wash"><stop stop-color="#4cfbda" stop-opacity=".21"/><stop offset="1" stop-color="#45e3d0" stop-opacity=".015"/></radialGradient>
+<pattern id="grid" width="51" height="60" patternUnits="userSpaceOnUse" x="30" y="26"><path d="M0 60V0H51" stroke="#b7f4ff" stroke-opacity=".18" stroke-width="1"/><path d="M0 3V0H3 M51 57V60H48" stroke="#b7f4ff" stroke-opacity=".45" stroke-width="1"/></pattern></defs>
+<rect width="816" height="408" fill="url(#grid)"/>
+<path d="M550.8 240L677 120.6" stroke="#9cf9e8" stroke-width="1.2" stroke-dasharray="4 5" opacity=".82"/>
+<g transform="translate(550.8 240)" stroke="#61f9df"><circle r="83" stroke-dasharray="3 5" opacity=".5" fill="url(#wash)"/><circle r="55" opacity=".5"/><circle r="29" opacity=".9"/><circle r="14" opacity=".75"/>
+<path d="M0-94V-74M0 74V94M-94 0H-74M74 0H94" stroke-width="1.5"/>
+<circle r="5.6" fill="#57ffe0" stroke="white" stroke-width="1.4"/></g>
+<g fill="white"><circle cx="677" cy="120.6" r="3.4"/><circle cx="680.7" cy="143" r="2" opacity=".7"/></g>
+</svg>
+<span class="sd">San Diego</span><span class="baja">Baja California</span>
+<span class="distance">~100 mi</span><span class="region">Training area</span>
+</div></div>
+<div class="wrap heroInner"><div class="heroCopy">
+<div class="kicker"><span class="tealline"></span>USS NIMITZ <b>/</b> 14 NOV 2004</div>
+<h1>The Tic Tac encounter</h1>
+<p>Four aircrew saw a white object over the Pacific. Another crew filmed a target later that day. Was it the same object?</p>
+<div class="heroActions"><a class="btn prime" href="#identification"><i data-i="scan"></i>Review findings</a><span class="state"><span></span>Unresolved</span></div>
+</div><button class="mapInfo" id="geo"><i data-i="pin"></i>Location evidence</button></div>
+</section>
+</div>
+<div class="wrap content">
+<section data-page id="footage" hidden><div class="kicker">NAVAL AIR SYSTEMS COMMAND &nbsp; / &nbsp; FLIR1</div><h1>Footage analysis</h1><p class="lead">Scrub the released file, step through individual frames or jump straight to the zoom change. All times run from the start of the clip.</p></section>
+<div id="workspace" class="pair">
+<article class="card player">
+<div class="cardHead"><h2><i data-i="film"></i> FLIR1 footage</h2><span class="meta">352 × 264 <b>·</b> 30 FPS</span></div>
+<div id="stage" class="stage">
+<video muted playsinline webkit-playsinline preload="metadata" id="film" aria-label="FLIR1, Navy targeting camera recording of the later flight"></video>
+<img alt="Selected FLIR1 frame" id="still" hidden><div class="corners" aria-hidden="true"></div>
+<div class="hud upper" id="frameRead">FRAME 0750</div><div class="hud lower">US NAVY <b>/</b> FLIR1</div>
+<button id="playarea" aria-label="Play or pause recording"></button><button id="expand" class="square" aria-label="Expand player" title="Expand player"><i data-i="expand"></i></button>
+</div>
+<div class="deck">
+<div class="scrub"><input type="range" id="seek" aria-label="Video frame" min="0" max="2287" value="750" step="1"></div>
+<div class="playrow"><button id="play" class="play" aria-label="Play"><i data-i="play"></i></button>
+<button class="ic" id="prev" title="Previous frame" aria-label="Previous frame"><i data-i="prev"></i></button>
+<button class="ic" id="next" title="Next frame" aria-label="Next frame"><i data-i="next"></i></button>
+<span class="time"><span id="time">00:25.00</span><span> / 01:16.27</span></span>
+<div class="spacer"></div>
+<button id="mute" class="ic" title="Toggle sound" aria-label="Unmute"><i data-i="mute"></i></button>
+<select id="rate" aria-label="Playback speed"><option value=".1">0.1×</option><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+<button id="mag" class="ic" aria-label="Cycle viewer magnification" title="Magnify the image"><i data-i="zoom"></i><span>1×</span></button>
+</div></div><p id="playerError" role="status" hidden></p>
+<div class="strip" id="filmLinks"><a href="#footage" class="action"><i data-i="layers"></i> Inspect key frames</a><button class="plain" data-jump="2236">Zoom change · 01:14.53</button></div>
+</article>
+<article id="timeline" class="card">
+<div class="cardHead"><h2><i data-i="time"></i> Encounter timeline</h2><span class="meta">14 NOV 2004</span></div>
+<div class="timeline">
+<div><em>RADAR REPORT</em><h3>Two jets diverted</h3><p>USS Princeton directed two F/A-18Fs to investigate a radar contact. <a class="cite" href="#ref-3" aria-label="Source 3">[3]</a><a class="cite" href="#ref-12" aria-label="Source 12">[12]</a></p></div>
+<div><em>VISUAL CONTACT</em><h3>A white object over disturbed water</h3><p>Four aircrew saw a smooth, elongated shape. Fravor descended as it appeared to climb. <a class="cite" href="#ref-3" aria-label="Source 3">[3]</a><a class="cite" href="#ref-4" aria-label="Source 4">[4]</a></p></div>
+<div><em class="amber">UNVERIFIED LINK</em><h3>A second contact, 60 miles away</h3><p>Fravor recalled a controller reporting a contact at the patrol point less than a minute later. <a class="cite" href="#ref-3" aria-label="Source 3">[3]</a></p></div>
+<div><em>LATER FLIGHT</em><h3>Underwood records FLIR1</h3><p>A different crew captured the video. One witness later recognized the target. <a class="cite" href="#ref-5" aria-label="Source 5">[5]</a><a class="cite" href="#ref-13" aria-label="Source 13">[13]</a></p></div>
+</div></article>
+<article id="moments" class="card" hidden><div class="cardHead"><h2><i data-i="layers"></i>Key frames</h2><span class="meta">FILE TIME</span></div><div id="jumpList"></div></article>
+</div>
+<section id="overviewMore" data-page>
+<div class="sectionTitle"><div><div class="kicker">EVIDENCE REVIEW</div><h2>Where the accounts diverge</h2></div><a href="#sources" class="action"><i data-i="book"></i>15 sources</a></div>
+<div class="three">
+<div class="card pad"><em>TIME IN VIEW</em><h3>8–10 seconds or 5 minutes?</h3><p>The 2017 interview describes loss of sight after seconds. Fravor recalled minutes. The witnesses may be describing different parts of the encounter. <a class="cite" href="#ref-4" aria-label="Source 4">[4]</a><a class="cite" href="#ref-13" aria-label="Source 13">[13]</a></p></div>
+<div class="card pad"><em>SIZE ESTIMATES</em><h3>30–40 feet or 46 feet?</h3><p>The 2017 account and 2020 Navy briefing differ. Neither provides a calibrated measurement, so using either size to calculate range adds uncertainty. <a class="cite" href="#ref-12" aria-label="Source 12">[12]</a><a class="cite" href="#ref-13" aria-label="Source 13">[13]</a></p></div>
+<div class="card pad"><em>RECORDING DATE</em><h3>November 1 or 14?</h3><p>The video catalog lists November 1. The Navy briefing dates the encounter to the 14th. The release statement confirms only the month, so the catalog cannot synchronize the events. <a class="cite" href="#ref-2" aria-label="Source 2">[2]</a><a class="cite" href="#ref-10" aria-label="Source 10">[10]</a><a class="cite" href="#ref-12" aria-label="Source 12">[12]</a></p></div>
+</div>
+<div class="card pad gap"><div class="kicker">EVIDENCE LINKS</div><h2>Can we follow one object?</h2>
+<div class="chain"><div><i data-i="eye"></i><strong>Visual encounter</strong><small>Two aircrews</small></div><span>Controller report</span><div><i data-i="radar"></i><strong>Patrol point</strong><small>Radar contact</small></div><span>Track unavailable</span><div><i data-i="film"></i><strong>FLIR1 target</strong><small>Later flight</small></div></div>
+<p>The controller’s call and a witness’s later recognition support a connection. Nothing in these records continuously follows a single object across the gaps. <a class="cite" href="#ref-3" aria-label="Source 3">[3]</a><a class="cite" href="#ref-13" aria-label="Source 13">[13]</a></p><a class="action" href="#physics">Test the one-object assumption</a>
+</div></section>
+<section id="lab" data-page hidden>
+<div class="sectionTitle"><div><div class="kicker">INDEPENDENT FRAME TEST</div><h2>Did the target suddenly speed up?</h2></div><button class="btn" id="slow"><i data-i="play"></i>Replay at 0.1×</button></div>
+<p class="lead">The spot widens from 7 to 15 pixels while the readout still says 1.0. The label changes two frames after the first clear enlargement. Select a pair of crops to inspect its full frame.</p>
+<div id="compares" class="three"></div>
+<div class="pair gap">
+<article class="card pad"><em>HORIZONTAL POSITION &nbsp; / &nbsp; ORIGINAL PIXELS</em>
+<h2>Which zoom timing fits?</h2><p>Both models assume steady drift relative to the camera before magnification. Only the zoom timing changes. A smaller error means the model follows the spot more closely.</p>
+<div class="legend"><span>Measured</span><span>Image timing</span><span>Label timing</span></div>
+<svg class="chart" id="drift" viewBox="0 0 560 275" role="img" aria-label="Measured horizontal position and two fitted paths over 0.6 seconds"></svg>
+<div class="stats"><div><small>Image timing</small><strong id="erA"></strong></div><div><small>Label timing</small><strong id="erB"></strong></div><div><small>No zoom</small><strong id="erC"></strong></div></div>
+<small>Root mean square error in original screen pixels</small></article>
+<article class="card pad"><em>ROBUSTNESS CHECK</em><h2>Challenge the fit</h2>
+<label class="lab">Brightness cutoff<output id="thresholdOut"></output></label><input id="threshold" type="range" aria-label="Brightness cutoff" min="60" max="80" value="70" step="10">
+<label class="lab">Assumed zoom center<output id="centerOut"></output></label><input id="center" type="range" aria-label="Zoom center in pixels" min="173" max="176" value="174" step="1">
+<label class="check"><input type="checkbox" id="keepWeak">Include faint transition frame 2237</label>
+<label class="check"><input type="checkbox" id="dropEarly">Omit disputed frames 2238 and 2239</label>
+<p class="insight" id="testResult" aria-live="polite"></p>
+<div class="row"><button class="btn" id="resetFit">Reset</button><button class="action" id="csv"><i data-i="table"></i>Save data as CSV</button></div>
+</article></div>
+<article class="card pad gap">
+<em>SEPARATE TEST &nbsp; / &nbsp; TWO FRAMES WITHHELD</em>
+<h2>Can the surrounding frames predict the jump?</h2>
+<div class="pair even">
+<div><p>Leave out frames 2238 and 2239, where the picture and zoom label appear to disagree. Fit the remaining 16 clear samples once. Use that same drift to predict each missing position at 1× and 2×.</p>
+<p id="heldConclusion" class="insight"></p></div>
+<div class="prediction"><table><thead><tr><th>Frame</th><th>Observed</th><th>At 1×</th><th>At 2×</th></tr></thead><tbody id="predict"></tbody></table>
+<small>Horizontal coordinates and root mean square errors in pixels. Select a frame to inspect it.</small></div></div>
+<label class="check"><input type="checkbox" id="wideWindow">Use the same measurement window in every frame</label>
+<small class="smallnote">This test uses the brightness and center settings above. It always excludes the weak transition frame. The fixed window uses columns 55–160 throughout. These two adjacent samples were selected after inspection and share the same camera. The result helps date the zoom change, without identifying the object.</small>
+</article>
+<div class="pair even gap">
+<article class="card pad"><em>ALREADY PUBLISHED</em><h2>The display lags the picture</h2><p>Powell and colleagues examined the lag and more than one zoom timing. Mick West also adjusted for it. Knuth and colleagues included zoom in a separate high-acceleration model. <a class="cite" href="#ref-6" aria-label="Source 6">[6]</a><a class="cite" href="#ref-7" aria-label="Source 7">[7]</a><a class="cite" href="#ref-14" aria-label="Source 14">[14]</a><a class="cite" href="#ref-15" aria-label="Source 15">[15]</a></p></article>
+<article class="card pad"><em>MEASURED HERE</em><h2>How much the delay matters</h2><p>The default timing test gives 2.85 vs 9.72 px of error. Withholding the two disputed samples gives 2.45 vs 29.30 px on those samples. I found no match for these exact tests in the sources reviewed. That does not establish publication priority. The residuals still show structure, so a uniform drift is only an approximation.</p></article>
+</div>
+<details><summary>Reproduce the measurements</summary>
+<p>Decode the NAVAIR MP4 with FFmpeg to 8-bit grayscale. Use zero-based frames at 30 fps. The active picture spans about 243 columns in the 352-pixel file. Coordinates begin at the upper left. <a class="cite" href="#ref-1" aria-label="Source 1">[1]</a></p>
+<p>From frames 2232–2250 use rows 130–136, columns 135–160 before frame 2237 and 55–132 thereafter. These hand-selected windows follow the spot while avoiding gate marks. Weight each x by the sum of pixel brightness above the cutoff, using max(pixel − cutoff, 0). Centers are rounded to 0.1 px. The width shown in the three crops spans the columns brighter than halfway between the local median and maximum.</p>
+<p>Frame 2237 is faint and excluded by default. The spot is clearly larger by 2238. The label first reads 2.0 on 2240. For each model fit x = c + z(a + bt) by ordinary least squares to the same sampled centers. Here c is the assumed zoom center, t is seconds since 74.40 and z is 1 or 2. Image timing applies 2× from frame 2237, label timing from 2240, and the control keeps 1×. Compare errors in unscaled screen pixels. The two transition samples drive much of the difference.</p>
+<p>This is a short, selected interval in compressed video. Blur, background, gate marks and the unknown optical center limit precision. This test compares timing choices. It cannot distinguish camera rotation from object acceleration or rule out a maneuver.</p>
+</details>
+<details><summary>Audio check and file integrity</summary><p>The two decoded audio channels match sample for sample. In a typical one-second block, a nearly constant offset accounts for 99.5% of signal power. I could not recover usable speech or engine evidence from this copy. The absence of a sound here says nothing about sound at the scene.</p><p>The power figure is the median of 76 complete one-second windows, using squared mean divided by mean square. The original file fingerprint is in Sources.</p></details>
+</section>
+<section id="physics" data-page hidden>
+<div class="kicker">PHYSICS &nbsp; / &nbsp; PATROL POINT</div><h1>Could one object make the trip?</h1>
+<p class="lead">Fravor recalled a contact roughly 60 miles east in under a minute. A single journey is an assumption you can switch off. The clock here is separate from the FLIR1 recording. <a class="cite" href="#ref-3" aria-label="Source 3">[3]</a></p>
+<div class="pair">
+<article class="card pad"><div class="row apart"><em>HYPOTHETICAL MOTION</em><button class="plain" id="resetTrip">Reset</button></div>
+<div class="selectLine" id="linkOpts"><button data-link="same" aria-pressed="true">One object</button><button data-link="different" aria-pressed="false">Separate contacts</button></div>
+<div class="distanceLine"><span></span><var id="pathDot"></var><span></span></div>
+<div class="row apart ends"><small>Last sighting</small><small>Patrol point</small></div>
+<div id="tripOutput">
+<div id="tripSpeed"></div><div id="tripSub"></div>
+<svg class="chart" id="tripPlot" role="img" aria-label="Speed over time for a constant speed trip and an idealized accelerating trip" viewBox="0 0 560 244"></svg>
+<div class="legend tripLegend"><span>Constant speed</span><span>Start and stop</span></div>
+<p id="tripExplain"></p>
+</div><div id="noTrip" hidden><h2>No speed can be inferred</h2><p>Each contact has only one reported location. Distance divided by time would describe the gap between two reports. The speed of either object is unknown.</p></div>
+</article>
+<article class="card pad"><em>MODEL INPUTS</em><h2>Test the report</h2><fieldset id="tripControls">
+<label class="lab">Distance <output id="milesOut"></output></label>
+<input type="range" id="miles" min="10" max="100" value="60" aria-label="Distance">
+<div class="selectLine unit"><button data-unit="mi" aria-pressed="true">Statute miles</button><button data-unit="nmi" aria-pressed="false">Nautical miles</button></div>
+<label class="lab">Elapsed time <output id="secondsOut"></output></label>
+<input type="range" id="seconds" min="5" max="120" value="60" aria-label="Elapsed seconds">
+</fieldset>
+<p class="insight">The testimony gives a rough distance in “miles.” The default uses statute miles and 60 seconds as a boundary. A shorter time at the same distance requires a higher average speed.</p>
+<p>Any curved path covers more ground. The data here do not specify a path, departure speed or stopping speed.</p>
+</article></div>
+<details><summary>Equations and limits</summary><p>The straight-line mean speed is distance divided by time. For the optional start-and-stop profile, an object accelerates uniformly from rest for half the trip time, then decelerates at the same rate to rest. The peak speed is 2d/t and the acceleration magnitude is 4d/t². Divide by 9.80665 m/s² to express it in g. A statute mile is 1,609.344 meters, a nautical mile 1,852 meters. The model ignores atmosphere and propulsion. It makes no claim about an actual g-load.</p></details>
+<div class="sectionTitle"><div><div class="kicker">IMAGE SCALE &nbsp; / &nbsp; 00:25.00</div><h2>How large was the filmed target?</h2></div></div>
+<div class="pair even">
+<article class="card pad"><div class="cropBox"><canvas id="sizeCrop" width="672" height="252" role="img" aria-label="Enlarged target with horizontal pixel width marked"></canvas></div><p>At frame 750 the dark spot spans about 17 pixels. A change in the brightness threshold gives 16–20 pixels. This is a contrast feature. Blur, orientation and glare can change its apparent width.</p><button data-jump="750" class="action">Inspect frame 750</button></article>
+<article class="card pad"><em>CONDITIONAL SIZE</em><h2 id="sizeEstimate"></h2><label class="lab">Assumed range <output id="rangeOut"></output></label>
+<input id="rangeKm" type="range" aria-label="Assumed range in kilometers" min="1" max="100" value="30"><p id="sizeBand"></p><p>For illustration, use a 0.35° field across 243 active pixels in narrow 2× mode. Projected width ≈ 2 × range × tan(0.35°/2) × pixel width / 243. The field and range are assumptions. Many size and distance pairs produce the same spot. <a class="cite" href="#ref-7" aria-label="Source 7">[7]</a><a class="cite" href="#ref-14" aria-label="Source 14">[14]</a></p></article></div>
+<details><summary>How the 17 pixels were counted</summary><p>Frame 750 shows TV mode. In columns 146–201 and rows 129–143, the median grayscale value is 108. Pixels below half that value span columns 164 through 180 inclusive. Moving the cutoff to 40% and 60% gives 16 and 20 pixels. Applying the nominal field of view to this frame is illustrative. It cannot confirm that the video shows the 30–46 ft object estimated in the earlier encounter.</p></details>
+</section>
+<section id="identification" data-page hidden><div class="kicker">IDENTIFICATION &nbsp; / &nbsp; ANALYST ASSESSMENT</div>
+<h1>What was the Tic Tac?</h1>
+<div class="verdict card"><div class="pad"><em class="amber">LEADING VIDEO HYPOTHESIS &nbsp; / &nbsp; LOW CONFIDENCE</em><h2>A distant aircraft could explain the film.</h2>
+<p>A moving aircraft can appear as a featureless spot when poorly resolved. A change in camera tracking could let it drift off center. The 2× zoom then magnifies that offset. I would test this explanation first. I cannot match a particular aircraft, operator or flight. <a class="cite" href="#ref-1" aria-label="Source 1">[1]</a><a class="cite" href="#ref-6" aria-label="Source 6">[6]</a><a class="cite" href="#ref-8" aria-label="Source 8">[8]</a></p>
+<p><strong>The earlier sighting remains unresolved.</strong> Two crews described a white object and a responsive turn. A witness later associated it with the video. That weighs against simply dismissing the link, yet no continuous track in the material reviewed proves it. <a class="cite" href="#ref-3" aria-label="Source 3">[3]</a><a class="cite" href="#ref-4" aria-label="Source 4">[4]</a><a class="cite" href="#ref-13" aria-label="Source 13">[13]</a></p>
+<a class="action" href="#footage"><i data-i="film"></i> Check the zoom evidence</a></div>
+<div class="idpic"><canvas id="idCrop" width="600" height="440" role="img" aria-label="Cropped US Navy TV frame showing the elongated dark shape"></canvas><span class="hud">FRAME 0750 &nbsp; / &nbsp; CROP</span></div></div>
+<div class="sectionTitle"><div><div class="kicker">COMPETING EXPLANATIONS</div><h2>What each explanation has to account for</h2></div></div>
+<p class="lead">Choose a candidate to see the supporting evidence, the strongest objection and the evidence that could settle it. These are judgments about fit. The evidence does not support numerical odds.</p>
+<div class="card cases"><div id="caseList" aria-label="Candidate explanations"></div><article id="caseInfo" class="pad" aria-live="polite"></article></div>
+<div class="pair even gap"><article class="card pad"><em>STRONGEST COUNTERARGUMENT</em><h2>Could the turn have been real?</h2><p>Yes. The crews watched from different positions and both accounts describe a response to Fravor’s turn. The 2017 interview even describes recognizing the later video. This is meaningful testimony. It still lacks a synchronized distance record. <a class="cite" href="#ref-3" aria-label="Source 3">[3]</a><a class="cite" href="#ref-4" aria-label="Source 4">[4]</a><a class="cite" href="#ref-13" aria-label="Source 13">[13]</a></p>
+<p>Knuth and colleagues estimated about 76 g in one FLIR model. Their calculation includes zoom and assumes a 40-foot target. It fits a selected family of trajectories. Without independent size, range and camera pointing history, that acceleration is model-dependent. <a class="cite" href="#ref-7" aria-label="Source 7">[7]</a></p></article>
+<article class="card pad"><em>DECISIVE MISSING EVIDENCE</em><h2>What would change the verdict?</h2>
+<p><strong>One continuous radar track.</strong> Time-stamped Princeton plots, track identifiers and uncertainties across the visual loss and patrol point could establish or break the speed claim.</p>
+<p><strong>Camera and aircraft telemetry.</strong> Synchronized pointing angles, zoom state, line-of-sight range and aircraft position would separate camera movement from target movement.</p>
+<p><strong>Independent flight records.</strong> Matching a specific aircraft, range test or balloon to the bearing, time and range could identify the source. A nearby operation by itself is insufficient.</p></article></div>
+</section>
+<section id="sources" data-page hidden>
+<div class="kicker">PUBLIC RECORD &nbsp; / &nbsp; 15 SOURCES</div><h1>Source register</h1>
+<p class="lead">The Navy confirmed the recording’s provenance. The Department of Defense described the phenomenon as unidentified when releasing the clip in April 2020. The assessments here are independent. <a class="cite" href="#ref-1" aria-label="Source 1">[1]</a><a class="cite" href="#ref-2" aria-label="Source 2">[2]</a></p>
+<div class="card pad filePanel"><div class="row apart"><h2><i data-i="film"></i> Navy release file</h2><button class="action" id="saveMP4">Save MP4</button></div>
+<p>Courtesy video, Naval Air Systems Command. The clip is a compressed public copy. Its file metadata dates to 2007 and does not establish the capture time. The SHA-256 value below identifies the exact bytes used here. <a class="cite" href="#ref-1" aria-label="Source 1">[1]</a><a class="cite" href="#ref-10" aria-label="Source 10">[10]</a></p>
+<code>eff0ffa55bcafee5dd7b0c4668c5bb21a9617feae8f0d01912a8c73a859dc170</code></div>
+<div id="sourceList" class="sources"></div>
+<details><summary>What I checked for prior publication</summary><p>I compared the final zoom transition against the Scientific Coalition for Ufology appendix, the Knuth et al. analysis and West’s writing and video. I searched public pages for FLIR1, frame numbers 2237–2240, zoom delay, pixel centroid, linear drift, RMSE holdout frames, and the error values. I found prior discussions of timing and movement. I did not find this exact frame selection, estimator and error comparison. Searches cannot exclude unpublished work, unindexed discussions or work on other encodings. <a class="cite" href="#ref-6" aria-label="Source 6">[6]</a><a class="cite" href="#ref-7" aria-label="Source 7">[7]</a><a class="cite" href="#ref-14" aria-label="Source 14">[14]</a><a class="cite" href="#ref-15" aria-label="Source 15">[15]</a></p></details>
+<details><summary>Map, film and type credits</summary><p>Terrain shaded from NOAA National Centers for Environmental Information (2022), ETOPO 2022 15 Arc-Second Global Relief Model, accessed 19 December 2026. The map illustrates the broad training area. Footage and stills courtesy of Naval Air Systems Command. The appearance of U.S. Department of Defense visual information does not imply or constitute DoD endorsement. <a class="cite" href="#ref-10" aria-label="Source 10">[10]</a><a class="cite" href="#ref-11" aria-label="Source 11">[11]</a></p>
+<pre>Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+&quot;Font Software&quot; refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+&quot;Reserved Font Name&quot; refers to any names specified as such after the
+copyright statement(s).
+
+&quot;Original Version&quot; refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+&quot;Modified Version&quot; refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+&quot;Author&quot; refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+&quot;Font Software&quot; refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+&quot;Reserved Font Name&quot; refers to any names specified as such after the
+copyright statement(s).
+
+&quot;Original Version&quot; refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+&quot;Modified Version&quot; refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+&quot;Author&quot; refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+&quot;Font Software&quot; refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+&quot;Reserved Font Name&quot; refers to any names specified as such after the
+copyright statement(s).
+
+&quot;Original Version&quot; refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+&quot;Modified Version&quot; refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+&quot;Author&quot; refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+</pre></details>
+</section>
+</div>
+</main>
+<footer><div class="wrap"><span>Independent case review &nbsp; / &nbsp; 19 Dec 2026</span><a href="#sources">Sources &amp; credits</a></div></footer>
+<dialog id="box" aria-labelledby="boxTitle"><div class="cardHead"><h2 id="boxTitle"></h2><button class="ic" id="closeBox" aria-label="Close"><i data-i="close"></i></button></div><div class="pad" id="boxContent"></div></dialog>
+<noscript>This investigation requires JavaScript. Open the accompanying Tic Tac brief for a printable summary.</noscript>
+<script>
+const FILES={"f0": "f0.webp", "f1260": "f1260.webp", "f2205": "f2205.webp", "f2234": "f2234.webp", "f2235": "f2235.webp", "f2236": "f2236.webp", "f2237": "f2237.webp", "f2238": "f2238.webp", "f2239": "f2239.webp", "f2240": "f2240.webp", "f2241": "f2241.webp", "f2244": "f2244.webp", "f2250": "f2250.webp", "f750": "f750.webp", "film": "FLIR.mp4", "pdf": "Tic-Tac-Brief.pdf"};
+const SOURCES=[
+ [
+  "Navy video",
+  "FLIR1 · Navy release file",
+  "Naval Air Systems Command",
+  "The MP4 used for every measurement in this investigation. The released copy has 2,288 frames at 30 fps.",
+  "https://www.navair.navy.mil/foia/sites/g/files/jejdrs566/files/2020-04/1%20-%20FLIR.mp4"
+ ],
+ [
+  "Statement",
+  "Historical Navy videos",
+  "U.S. Department of Defense · 27 Apr 2020",
+  "Confirms the Navy provenance of the November 2004 video. The two 2015 videos concern different events. The statement leaves the object unidentified.",
+  "https://www.war.gov/News/Releases/article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/"
+ ],
+ [
+  "Testimony",
+  "David Fravor’s written statement",
+  "House Oversight Committee · 26 Jul 2023",
+  "Pages 1–2 cover the visual encounter, the controller’s patrol-point report, and the later recording by another crew. The statement does not include radar data.",
+  "https://oversight.house.gov/wp-content/uploads/2023/07/David-Fravor-Statement-for-House-Oversight-Committee.pdf"
+ ],
+ [
+  "Interview",
+  "David Fravor and Alex Dietrich",
+  "CBS News · 60 Minutes · 2021",
+  "Two pilots discuss what they saw. The broadcast places the training group roughly 100 miles southwest of San Diego on November 14.",
+  "https://www.cbsnews.com/news/ufo-military-intelligence-60-minutes-2021-08-29/"
+ ],
+ [
+  "Interview",
+  "Chad Underwood’s account",
+  "Matthew Phelan · New York Magazine · 19 Dec 2019",
+  "Underwood describes recording the target on a later flight and recalls unusual motion. His recollections do not supply synchronized range measurements.",
+  "https://medium.com/new-york-magazine/navy-pilot-who-filmed-a-ufo-speaks-it-wasnt-behaving-by-the-laws-of-physics-d9b8d3b6fc1d"
+ ],
+ [
+  "Analysis",
+  "The distant aircraft hypothesis",
+  "Mick West · Metabunk · 2017–2020",
+  "An independent interpretation of the recording. A distant aircraft and a change in tracking could account for the image. No specific flight was matched.",
+  "https://www.metabunk.org/threads/2004-uss-nimitz-tic-tac-ufo-flir-footage-flir1.9190/"
+ ],
+ [
+  "Model",
+  "Estimating flight characteristics",
+  "Knuth, Powell & Reali · Entropy · 2019",
+  "The authors fit several motion models and infer high acceleration. Their analysis accounts for zoom and assumes a 40-foot object. Their narrow field-of-view values inform the optional scale calculation here.",
+  "https://www.mdpi.com/1099-4300/21/10/939"
+ ],
+ [
+  "Analysis",
+  "Cutting the Chaff",
+  "Luke M. Herrington · Joint Force Quarterly · 2023",
+  "The author discusses aircraft, test activity and meteor or ice returns. These are hypotheses in a journal article, without a definitive match to the sighting.",
+  "https://ndupress.ndu.edu/Portals/68/Documents/jfq/jfq-110/jfq-110_26-34_Herrington.pdf"
+ ],
+ [
+  "Flight record",
+  "X-43A Hyper-X",
+  "NASA · Armstrong Flight Research Center",
+  "NASA dates the record-setting flight to 16 November 2004, two days after the encounter. This rules out that specific flight.",
+  "https://www.nasa.gov/reference/x-43a/"
+ ],
+ [
+  "Video catalog",
+  "FLIR – UAP · 955825",
+  "Naval Air Systems Command · DVIDS",
+  "The public-domain catalog entry lists 1 November. The encounter date here comes from the crew reporting. The release statement confirms the month only.",
+  "https://www.dvidshub.net/video/955825/flir-uap"
+ ],
+ [
+  "Terrain",
+  "ETOPO 2022 global relief model",
+  "NOAA National Centers for Environmental Information",
+  "The regional relief uses the 15 arc-second surface grid, with shading added here. The offshore marker represents a broad training area described by CBS.",
+  "https://doi.org/10.25921/fd45-gt74"
+ ],
+ [
+  "Case slide",
+  "Tic Tac case · 14 November 2004",
+  "Navy briefing · 31 Aug 2020 · slide 4",
+  "Released under FOIA and mirrored by The Black Vault. Describes an estimated 46-foot object and limited technical data. It locates the case about 30 nautical miles off Mexico.",
+  "https://documents2.theblackvault.com/documents/navy/DON-NAVY-2021-008741.pdf#page=9"
+ ],
+ [
+  "Witness report",
+  "QUEUE interview 20170024A",
+  "7 Sep 2017 · redacted report · transcript via UAPTEE",
+  "Pages 3–5 describe the initial crossing, subsequent turns, loss of sight and later recognition of the filmed target. An interview recorded nearly 13 years later. The scanned text may contain OCR errors.",
+  "https://uaptee.com/records/navy-foia-02/"
+ ],
+ [
+  "Prior work",
+  "A forensic analysis of the Nimitz encounter",
+  "Powell et al. · Scientific Coalition for Ufology",
+  "See the appendix around PDF pages 205–207. It describes the picture enlarging before the indicator changes and considers alternate timings.",
+  "https://www.nicap.org/match/1-correlations-early/20041114/Nimitx-report.pdf#page=205"
+ ],
+ [
+  "Prior work",
+  "FLIR1 review of the zoom indicator",
+  "Mick West · 2020",
+  "The independent video breakdown also discusses delayed zoom labels and image movement relative to the tracker.",
+  "https://www.youtube.com/watch?v=U1di0XIa9RQ"
+ ]
+];
+const OBS=[[2232, 157.9, 158.1, 158.3], [2233, 156.7, 156.8, 156.9], [2234, 155.5, 155.5, 155.5], [2235, 154.5, 154.4, 154.4], [2236, 152.1, 152.0, 152.2], [2237, 122.5, 124.0, 124.6], [2238, 116.8, 117.0, 117.1], [2239, 109.8, 110.1, 110.2], [2240, 102.8, 103.0, 103.2], [2241, 97.0, 97.3, 97.5], [2242, 91.6, 91.8, 92.0], [2243, 88.6, 88.8, 89.0], [2244, 86.1, 86.4, 86.6], [2245, 83.0, 83.7, 83.9], [2246, 80.4, 80.6, 80.8], [2247, 77.3, 77.4, 77.6], [2248, 73.3, 73.4, 73.6], [2249, 69.7, 69.8, 70.0], [2250, 65.9, 66.0, 66.1]];
+const $=id=>document.getElementById(id),all=sel=>Array.from(document.querySelectorAll(sel)),num=n=>Math.round(n).toLocaleString("en-US")
+const paths={
+share:'M7.4 10.5l9-5M7.4 13.5l9 5M8 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0M22 4a3 3 0 1 1-6 0 3 3 0 0 1 6 0M22 20a3 3 0 1 1-6 0 3 3 0 0 1 6 0',
+scan:'M3 8V4a1 1 0 0 1 1-1h4M16 3h4q1 0 1 1v4M21 16v4q0 1-1 1h-4M8 21H4q-1 0-1-1v-4M7 12a5 5 0 1 1 10 0 5 5 0 0 1-10 0M2 12h3m14 0h3M12 2v3m0 14v3',
+pin:'M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13ZM9 9a3 3 0 1 1 6 0 3 3 0 0 1-6 0',
+film:'M3 4h18q1 0 1 1v14q0 1-1 1H3q-1 0-1-1V5q0-1 1-1ZM6 4v16m12-16v16M2 9h4m-4 6h4M18 9h4m-4 6h4M10 9l4.5 3-4.5 3z',
+time:'M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0M12 6v6l4 2',
+expand:'M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6',
+close:'M5 5l14 14M19 5 5 19',play:'M7 4l13 8-13 8Z',pause:'M6 5h4v14H6zm8 0h4v14h-4z',prev:'M18 5 8 12l10 7zM5 5v14',next:'M6 5l10 7-10 7zM19 5v14',
+zoom:'M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0m-2 5 6 6M7 10h6m-3-3v6',
+mute:'M3 9h4l5-5v16l-5-5H3zM17 9l5 6m0-6-5 6',
+sound:'M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14',
+layers:'m2 8 10-5 10 5-10 5zM2 12l10 5 10-5M2 16l10 5 10-5',
+book:'M12 6q-5-4-10-2v15q6-2 10 2 4-4 10-2V4q-5-2-10 2v15',eye:'M1 12q11-16 22 0-11 16-22 0zM16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0',
+radar:'M22 12a10 10 0 1 1-10-10m6 10a6 6 0 1 1-6-6m0 6 9-9M13 12a1 1 0 1 1-2 0 1 1 0 0 1 2 0',
+table:'M3 4h18v16H3zM3 9h18M3 15h18M10 9v11',
+doc:'M5 2h9l5 5v15H5zM14 2v6h5M8 12h8m-8 4h6',
+web:'M3 4h18v16H3zM3 9h18M6 6.5h1m3 0h1'
+}
+function icon(name){return '<i class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="'+(['play','pause','prev','next'].includes(name)?'currentColor':'none')+'" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="'+paths[name]+'"/></svg></i>'}
+all('[data-i]').forEach(i=>i.outerHTML=icon(i.dataset.i))
+function cite(s){return s.replace(/\[\[([\d,]+)\]\]/g,(_,n)=>n.split(',').map(i=>'<a class="cite" href="#ref-'+i+'" aria-label="Source '+i+'">['+i+']</a>').join(''))}
+const box=$('box'),film=$('film'),still=$('still'),stage=$('stage'),seek=$('seek'),player=document.querySelector('.player')
+function dialog(title,content){film.pause();$('boxTitle').textContent=title;$('boxContent').innerHTML=cite(content);if(!box.open)box.showModal()}
+$('closeBox').onclick=()=>box.close()
+box.addEventListener('click',e=>{if(e.target===box&&e.clientX<box.getBoundingClientRect().left||e.target===box&&e.clientX>box.getBoundingClientRect().right)box.close()})
+$('geo').onclick=()=>dialog('Where did this happen?','<p>The map illustrates the training group’s approximate position, about 100 miles southwest of San Diego according to CBS. The rings mark a general area. They are not radar returns or a measured error radius. [[4,11]]</p><p>A Navy briefing placed the case about 30 nautical miles off Mexico. A redacted interview gives 40–60 nautical miles west of the San Diego coast in its header, then roughly 80 in the training narrative. [[12,13]]</p><p>Those numbers use different reference points and may describe different stages. There is no defensible single intercept coordinate here. The dashed line shows geographic context only.</p>')
+function route(){
+ const key=location.hash.slice(1),ref=/^ref-\d+$/.test(key)?$(key):null
+ const page=ref?'sources':(['footage','physics','identification','sources'].includes(key)?key:'overview')
+ if(box.open)box.close()
+ if(player.classList.contains('big'))expand()
+ film.pause()
+ all('[data-page]').forEach(el=>el.hidden=el.id!==page&&!(page==='overview'&&el.id==='overviewMore')&&!(page==='footage'&&el.id==='lab'))
+ $('workspace').hidden=!['overview','footage'].includes(page)
+ $('timeline').hidden=$('filmLinks').hidden=page!=='overview'
+ $('moments').hidden=page!=='footage'
+ all('nav a').forEach(a=>{if(a.hash==='#'+page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
+ if(ref){ref.focus({preventScroll:true});ref.scrollIntoView({block:'start'})}else{window.scrollTo(0,0);document.querySelector('main').focus({preventScroll:true})}
+}
+window.addEventListener('hashchange',route)
+document.addEventListener('click',e=>{let a=e.target.closest('a[href^="#"]');if(a&&location.hash===a.hash){e.preventDefault();route()}})
+function progress(el){el.style.setProperty('--progress',(el.value-el.min)/(el.max-el.min)*100+'%')}
+all('input[type=range]').forEach(el=>{el.addEventListener('input',()=>progress(el));progress(el)})
+function time(f,prec=2){return String(Math.floor(f/1800)).padStart(2,'0')+':'+((f%1800)/30).toFixed(prec).padStart(prec+3,'0')}
+function src(f){return FILES['f'+f]}
+const jumpFrames=[[0,'Opening infrared view'],[750,'Dark target in TV mode'],[1260,'Return to infrared'],[2205,'Target near center'],[2236,'Before the zoom change'],[2238,'Larger spot, label at 1.0'],[2240,'Label changes to 2.0'],[2250,'Target near the left edge']]
+$('jumpList').innerHTML=jumpFrames.map(([i,label])=>'<button data-at="'+i+'"><img src="'+src(i)+'" alt=""><span><small>'+time(i,3)+'</small><strong>'+label+'</strong></span></button>').join('')
+let frame=750,mag=1,playing=false,raf,requested=750
+function showFrame(i){
+ frame=Math.min(2287,Math.max(0,i));seek.value=frame;progress(seek)
+ $('time').textContent=time(frame);$('frameRead').textContent='FRAME '+String(frame).padStart(4,'0')
+ all('[data-at]').forEach(el=>el.classList.toggle('active',+el.dataset.at===frame))
+ if(mag>1)origin()
+}
+function origin(){
+ let x=176;if(frame>=2232&&frame<=2250)x=OBS[frame-2232][2]
+ if(frame>2250)x=55
+ const w=stage.clientWidth,h=stage.clientHeight
+ const f=w?Math.min(w,h*4/3)/w:1
+ const v=Math.min(.995,Math.max(.005,.5+(x/352-.5)*f*mag/Math.max(1,mag-1)))
+ stage.style.setProperty('--ox',v*100+'%')
+}
+function selectFrame(i){
+ film.pause();requested=Math.min(2287,Math.max(0,i));showFrame(requested)
+ if(src(frame)){still.src=src(frame);still.hidden=false}else if(film.readyState>=2){still.hidden=true}
+ if(film.readyState>=1)film.currentTime=(frame+.35)/30
+}
+film.onloadedmetadata=()=>{if(film.paused)film.currentTime=(requested+.35)/30}
+film.onseeked=()=>{if(!src(frame)||!film.paused)still.hidden=true}
+film.onerror=()=>{$('playerError').textContent='Video playback is unavailable in this viewer. Open the file in a browser with MP4 support. The built-in stills and measurements remain available.';$('playerError').hidden=false}
+function tick(){
+ if(film.paused)return
+ const f=Math.floor(film.currentTime*30+.00001);if(f!==frame)showFrame(f)
+ raf=requestAnimationFrame(tick)
+}
+function playLabel(on){
+ $('play').innerHTML=icon(on?'pause':'play');$('play').ariaLabel=on?'Pause':'Play'
+}
+film.onplaying=()=>{still.hidden=true;playLabel(true);cancelAnimationFrame(raf);tick()}
+film.onpause=()=>{playLabel(false);cancelAnimationFrame(raf)}
+film.onended=()=>{showFrame(2287);playLabel(false)}
+async function togglePlay(){
+ if(!film.paused){film.pause();return}
+ if(frame>=2287)selectFrame(0)
+ try{await film.play();$('playerError').hidden=true}catch(e){if(e.name!=='AbortError')film.onerror()}
+}
+film.src=FILES.film;still.src=src(750);still.hidden=false;showFrame(750)
+$('play').onclick=$('playarea').onclick=togglePlay
+$('prev').onclick=()=>selectFrame(frame-1);$('next').onclick=()=>selectFrame(frame+1)
+seek.oninput=()=>selectFrame(+seek.value)
+$('rate').onchange=()=>{film.playbackRate=+$('rate').value}
+$('mute').onclick=()=>{film.muted=!film.muted;$('mute').innerHTML=icon(film.muted?'mute':'sound');$('mute').ariaLabel=film.muted?'Unmute':'Mute'}
+$('mag').onclick=()=>{mag=mag===4?1:mag*2;stage.style.setProperty('--mag',mag);$('mag').querySelector('span').textContent=mag+'×';origin()}
+function expand(){let big=player.classList.toggle('big');$('expand').innerHTML=icon(big?'close':'expand');$('expand').title=big?'Close expanded player':'Expand player';$('expand').ariaLabel=$('expand').title;document.body.style.overflow=big?'hidden':'';origin()}
+$('expand').onclick=expand
+window.addEventListener('resize',origin)
+window.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&player.classList.contains('big'))expand()
+ if(box.open||$('workspace').hidden||e.altKey||e.metaKey||e.ctrlKey||['INPUT','BUTTON','SELECT','A','SUMMARY'].includes(e.target.tagName))return
+ if(['ArrowLeft','ArrowRight',' '].includes(e.key)){e.preventDefault();if(e.key===' ')togglePlay();else selectFrame(frame+(e.key==='ArrowLeft'?-1:1))}
+})
+function goToFrame(f,scroll=true){
+ selectFrame(f)
+ if(location.hash!=='#footage')location.hash='footage'
+ else if(scroll)window.scrollTo(0,0)
+}
+all('[data-at]').forEach(b=>b.onclick=()=>goToFrame(+b.dataset.at,true))
+all('[data-jump]').forEach(b=>b.onclick=()=>goToFrame(+b.dataset.jump))
+$('slow').onclick=()=>{goToFrame(2225);$('rate').value='.1';$('rate').onchange();togglePlay()}
+function loadImage(file,cb){let im=new Image();im.onload=()=>cb(im);im.src=file}
+for(const [i,width,lab] of [[2236,7,'1.0'],[2238,15,'1.0'],[2240,16,'2.0']]){
+ let bt=document.createElement('button');bt.className='card compare';bt.innerHTML='<canvas width="510" height="132" aria-label="Zoom indicator and bright spot from frame '+i+'"></canvas><div class="row apart"><small>'+time(i,3)+'</small><strong>'+lab+' · '+width+' px</strong></div>';bt.onclick=()=>goToFrame(i);$('compares').append(bt)
+ loadImage(src(i),im=>{const ctx=bt.firstChild.getContext('2d');ctx.drawImage(im,62,68,24,26,0,0,120,132);ctx.drawImage(im,81,116,109,37,128,0,382,132)})
+}
+loadImage(src(750),im=>{
+ const c=$('sizeCrop').getContext('2d');c.imageSmoothingEnabled=false;c.drawImage(im,125,119,96,36,0,0,672,252);c.strokeStyle='#61ebd4';c.lineWidth=2.5;c.beginPath();c.moveTo(273,168);c.lineTo(273,187);c.lineTo(392,187);c.lineTo(392,168);c.stroke();c.font='21px monospace';c.textAlign='center';c.fillStyle='#61ebd4';c.fillText('17 px',332,216)
+ const g=$('idCrop').getContext('2d');g.drawImage(im,111,91,123,90,0,0,600,440);g.strokeStyle='#61ebd4';g.lineWidth=3
+ for(let x of [211,389])for(let y of [171,284]){g.beginPath();g.moveTo(x<300?x+20:x-20,y);g.lineTo(x,y);g.lineTo(x,y<220?y+20:y-20);g.stroke()}
+})
+const mint='#61ebd4',amber='#f2bc78',gray='#304552'
+function line(x,y,X,Y,color=gray,w=1,style=''){return '<line x1="'+x+'" y1="'+y+'" x2="'+X+'" y2="'+Y+'" stroke="'+color+'" stroke-width="'+w+'" '+style+'/>'}
+function txt(x,y,s,a='middle'){return '<text x="'+x+'" y="'+y+'" text-anchor="'+a+'">'+s+'</text>'}
+function circle(x,y,r){return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="#eff8ff" stroke="#08131e" stroke-width="1.4"/>'}
+function fit(data,zero,start){
+ let aa=0,ab=0,bb=0,ay=0,by=0
+ const rows=data.map(([k,x])=>{const t=(k-2232)/30,z=k>=start?2:1;aa+=z*z;ab+=z*z*t;bb+=z*z*t*t;ay+=z*(x-zero);by+=z*t*(x-zero);return {t,z,x}})
+ let a=(ay*bb-by*ab)/(aa*bb-ab*ab),b=(aa*by-ab*ay)/(aa*bb-ab*ab)
+ let ys=rows.map(({t,z})=>zero+z*(a+b*t))
+ return {a,b,ys,rms:Math.sqrt(ys.reduce((n,y,i)=>n+(y-data[i][1])**2,0)/data.length)}
+}
+let exportText=''
+const FIXED=[[2232, 151.8, 155.1, 158.3], [2233, 151.6, 154.0, 156.9], [2234, 150.0, 153.7, 155.5], [2235, 144.3, 151.4, 153.4], [2236, 145.9, 148.1, 151.2], [2237, 122.5, 124.0, 124.6], [2238, 116.8, 117.0, 117.1], [2239, 109.8, 110.1, 110.2], [2240, 102.8, 103.0, 103.2], [2241, 97.0, 97.3, 97.5], [2242, 91.6, 91.8, 92.0], [2243, 88.6, 88.8, 89.0], [2244, 86.1, 86.4, 86.6], [2245, 83.0, 83.7, 83.9], [2246, 80.4, 80.6, 80.8], [2247, 77.3, 77.4, 77.6], [2248, 73.3, 73.4, 73.6], [2249, 69.7, 69.8, 70.0], [2250, 65.9, 66.0, 66.1]]
+function holdout(){
+ const level=(+$('threshold').value-50)/10,c=+$('center').value
+ const data=($('wideWindow').checked?FIXED:OBS).map(row=>[row[0],row[level]]).filter(([k])=>k!==2237)
+ const withheld=data.filter(([k])=>k===2238||k===2239)
+ const {a,b}=fit(data.filter(([k])=>k!==2238&&k!==2239),c,2240)
+ const errors=[0,0];let out=''
+ for(let [k,x] of withheld){
+  let offset=a+b*(k-2232)/30
+  out+='<tr><td><button class="plain" data-view="'+k+'">'+k+'</button></td><td>'+x.toFixed(1)+'</td>'
+  for(let z of [1,2]){const pred=c+z*offset;errors[z-1]+=(pred-x)**2;out+='<td>'+pred.toFixed(1)+'</td>'}
+  out+='</tr>'
+ }
+ const [one,two]=errors.map(v=>Math.sqrt(v/2).toFixed(2))
+ $('predict').innerHTML=out+'<tr><th colspan="2">Prediction error</th><th>'+one+'</th><th>'+two+'</th></tr>'
+ all('[data-view]').forEach(el=>el.onclick=()=>goToFrame(+el.dataset.view))
+ $('heldConclusion').textContent='Error at 2× is '+two+' pixels, versus '+one+' at 1×. The spot is much closer to the enlarged prediction while the readout still says 1.0.'
+}
+$('wideWindow').oninput=holdout
+
+function updateFit(){
+ holdout()
+ const zero=+$('center').value,level=+$('threshold').value,allWeak=$('keepWeak').checked,omit=$('dropEarly').checked
+ const a=OBS.filter(([k])=>(k!==2237||allWeak)&&(!omit||![2238,2239].includes(k))).map(r=>[r[0],r[(level-50)/10]])
+ const A=fit(a,zero,2237),B=fit(a,zero,2240),C=fit(a,zero,9999)
+ $('thresholdOut').textContent=level+' / 255';$('centerOut').textContent=zero+' px'
+ ;[A,B,C].forEach(({rms},i)=>$('er'+'ABC'[i]).textContent=rms.toFixed(2)+' px')
+ const X=k=>52+(k-2232)*26.8,Y=x=>19+(170-x)*1.78
+ let svg=''
+ for(let n of [60,80,100,120,140,160])svg+=line(52,Y(n),535,Y(n))+txt(42,Y(n)+5,n,'end')
+ for(let k of [2232,2238,2244,2250])svg+=txt(X(k),252,(k/30).toFixed(1)+'s')
+ for(let i=1;i<a.length;i++){
+  for(let [trace,color] of [[B,amber],[A,mint]])svg+=line(X(a[i-1][0]),Y(trace.ys[i-1]),X(a[i][0]),Y(trace.ys[i]),color,2.7,a[i][0]-a[i-1][0]>1?'stroke-dasharray="4 3"':'')
+ }
+ exportText='frame_zero_based,file_seconds,brightness_cutoff,zoom_center,observed_x,image_zoom_prediction,label_zoom_prediction,no_zoom_prediction\n'
+ a.forEach(([k,x],i)=>{svg+=circle(X(k),Y(x),4.7);exportText+=[k,(k/30).toFixed(6),level,zero,x,...[A,B,C].map(tr=>tr.ys[i].toFixed(5))].join(',')+'\n'})
+ $('drift').innerHTML=svg
+ $('testResult').textContent=a.length+' samples. '+(omit&&!allWeak?'The two zoom models now make identical predictions. Those two frames distinguish the timing choices.':omit?'Only the faint transition frame now separates the two zoom timings.':'Image timing fits better here. Omit frames 2238 and 2239 to see how much the result depends on those observations.')
+}
+;['center','threshold','keepWeak','dropEarly'].forEach(id=>$(id).oninput=updateFit)
+$('resetFit').onclick=()=>{$('threshold').value=70;$('center').value=174;$('wideWindow').checked=$('keepWeak').checked=$('dropEarly').checked=false;['center','threshold'].forEach(id=>progress($(id)));updateFit()}
+$('csv').onclick=()=>save(new Blob([exportText],{type:'text/csv'}),'FLIR1-measurements.csv')
+updateFit()
+let unit='mi',same=true
+function trip(){
+ let miles=+$('miles').value,t=+$('seconds').value,d=miles*(unit==='mi'?1609.344:1852),mean=d/t,mph=mean*3600/1609.344,g=4*d/t**2/9.80665
+ $('tripControls').disabled=!same;$('tripOutput').hidden=!same;$('pathDot').hidden=!same;$('noTrip').hidden=same;document.querySelector('.distanceLine').classList.toggle('off',!same)
+ $('milesOut').textContent=miles+' '+unit;$('secondsOut').textContent=t+' s'
+ $('tripSpeed').textContent=num(mph)+' mph'
+ $('tripSub').textContent='Mean speed · '+num(mean)+' m/s over '+(d/1000).toFixed(1)+' km'
+ $('tripExplain').textContent='If it started and ended at rest with equal time accelerating and braking, it would peak at '+num(2*mph)+' mph and require '+g.toFixed(2)+' g in each phase. An object already moving at constant speed would need no acceleration along the path.'
+ all('[data-unit]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.unit===unit))
+ all('[data-link]').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.link==='same')===same))
+ let svg=''
+ for(let i=0;i<3;i++){let y=193-i*80;svg+=line(92,y,532,y)+txt(82,y+5,num(mph*i),'end')}
+ for(let i=0;i<3;i++)svg+=txt(92+i*220,224,(t*i/2)+' s')
+ svg+=txt(37,16,'mph')+line(92,113,532,113,amber,2.7,'stroke-dasharray="7 4"')+line(92,193,312,33,mint,3)+line(312,33,532,193,mint,3)+circle(312,33,5)
+ $('tripPlot').innerHTML=svg
+}
+
+all('[data-unit]').forEach(b=>b.onclick=()=>{unit=b.dataset.unit;trip()})
+all('[data-link]').forEach(b=>b.onclick=()=>{same=b.dataset.link==='same';trip()})
+$('miles').oninput=$('seconds').oninput=trip
+$('resetTrip').onclick=()=>{unit='mi';same=true;$('miles').value=60;$('seconds').value=60;['miles','seconds'].forEach(id=>progress($(id)));trip()}
+trip()
+function size(){let km=+$('rangeKm').value,w=2*km*1000*Math.tan(.35*Math.PI/360)/243
+ $('sizeEstimate').textContent=(17*w).toFixed(1)+' m projected width';$('rangeOut').textContent=km+' km'
+ $('sizeBand').textContent='At this assumed range, 16–20 pixels would represent '+(16*w).toFixed(1)+'–'+(20*w).toFixed(1)+' m. This measures the apparent feature, which may cover only part of an object.'}
+$('rangeKm').oninput=size;size()
+const candidates=[
+ ['Distant aircraft','Best lead for the footage','A conventional aircraft','Limited resolution can hide small features. The recorded spot drifts left and its apparent width roughly doubles near the zoom change. A tracking change could amplify that motion. [[1,6,14]]','The crews’ report of a nearby smooth white object that reacted to their turn is harder to reconcile with a distant plane. Underwood recalled unusual behavior too. [[3,5,13]]','Compare the original pointing history and range against civilian and military flight tracks. A matching bearing alone could fit many aircraft.'],
+ ['Separate contacts','Plausible account of the whole case','More than one source','The visual encounter ended before the later patrol-point call. Another crew filmed the target on a separate flight. Multiple contacts need no extraordinary travel between observations. [[3,4]]','A controller associated the patrol contact with the sighting. A witness also recognized the filmed object. This is positive testimony for continuity, although recognition of a blurry shape is uncertain. [[3,13]]','Recover the original radar plots with uncertainties, time codes and track histories. Two simultaneous tracks or a continuous trajectory would strongly favor one interpretation.'],
+ ['Balloon','Partial fit','A drifting balloon','A smooth, pale envelope without visible wings would fit part of the description. Uncertain range makes wind drift and observer motion hard to separate. [[3,13]]','A passive balloon does not readily explain a controlled climbing turn if that motion was accurately perceived. It also offers no clear link to the water disturbance.','Match launch logs and altitude-dependent winds to independent positions over time. A verified sustained crosswind maneuver would weaken this lead.'],
+ ['Drone or test vehicle','Possible, uncorroborated','A human-built test vehicle','The offshore range supported testing. A remotely operated vehicle could maneuver and a foreshortened shape could obscure some features. [[8]]','No release here links a particular system to the encounter. NASA’s documented X-43A record flight took place on November 16. That specific flight cannot explain November 14. [[9,12]]','A test schedule would need a matching launch, time, location and flight profile. A program operating in the region is insufficient.'],
+ ['Radar or optical effects','Partial fit','Misassociated returns or apparent motion','Radar clutter could confuse track association. Camera pointing, zoom and observer movement can alter apparent target motion. These mechanisms could explain some extreme speed estimates. [[6,8,14]]','A radar artifact alone cannot account for four people reporting a white shape. The video also contains a persistent contrast feature. A meteor would struggle to explain a sustained responsive maneuver. [[1,3,4]]','Examine simultaneous raw returns, weather, viewing angles, tracking status and other independent sensors. The film alone cannot demonstrate a radar fault.'],
+ ['Marine activity','Potential explanation for the water','A separate surface disturbance','Both accounts place unusual white water in an otherwise calm sea. A submerged vessel or a wake might explain that detail. [[3,4,13]]','No vessel emerges in the cited accounts. An object appearing above a patch of water in the line of sight does not establish common position, emergence or submersion.','Time-matched surface imagery or vessel and exercise records could support this explanation. The later clip does not show the reported disturbance.'],
+ ['Exotic craft','No diagnostic evidence','Unconventional or nonhuman technology','If the same object actually made every maneuver and the patrol-point transit, the flight profile would deserve close investigation. A published model infers high acceleration under stated assumptions. [[3,7]]','An unusual flight profile would not by itself identify a manufacturer, propulsion system or origin. Nothing in this record distinguishes extraterrestrial technology from other explanations. [[1,2]]','First establish performance with independent calibrated sensors. Attribution would require separate evidence such as diagnostic hardware with documented provenance.']
+]
+function candidate(i){
+ const [,tag,title,pro,con,test]=candidates[i]
+ all('.caseBtn').forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
+ $('caseInfo').innerHTML=cite('<em>'+tag.toUpperCase()+'</em><h2>'+title+'</h2><h3>What fits</h3><p>'+pro+'</p><h3>What weighs against it</h3><p>'+con+'</p><h3>Decisive test</h3><p>'+test+'</p>')
+}
+candidates.forEach(([label],i)=>{let b=document.createElement('button');b.className='caseBtn';b.textContent=label;b.onclick=()=>candidate(i);$('caseList').append(b)});candidate(0)
+$('sourceList').innerHTML=SOURCES.map(([type,title,who,note,url],i)=>'<article class="card pad" tabindex="-1" id="ref-'+(i+1)+'"><em>['+(i+1)+'] &nbsp;'+type.toUpperCase()+'</em><h2>'+title+'</h2><small>'+who+'</small><p>'+note+'</p><a href="'+url+'" target="_blank" rel="noopener noreferrer">Open source</a></article>').join('')
+route()
+const standalone=FILES.film.startsWith('data:')
+function save(file,name){
+ let url=URL.createObjectURL(file),a=document.createElement('a')
+ a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove()
+ setTimeout(()=>URL.revokeObjectURL(url),60000)
+}
+async function blobFrom(url){
+ if(url.startsWith('data:')){
+  const idx=url.indexOf(','),raw=atob(url.slice(idx+1)),bytes=new Uint8Array(raw.length)
+  for(let i=0;i<bytes.length;i++)bytes[i]=raw.charCodeAt(i)
+  return new Blob([bytes],{type:url.substring(5,url.indexOf(';'))})
+ }
+ let r=await fetch(url);if(!r.ok)throw new Error('Could not load this file.');return r.blob()
+}
+$('saveMP4').onclick=async()=>{try{save(await blobFrom(FILES.film),'FLIR.mp4')}catch{window.open(SOURCES[0][4],'_blank','noopener')}}
+const toData=blob=>new Promise((resolve,reject)=>{let reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsDataURL(blob)})
+async function prepareOffline(){
+ let source=await (await fetch('index.html')).text()
+ if(!source.includes('const FILES='))throw new Error('Case page unavailable')
+ let pairs=await Promise.all([...Object.values(FILES),...[]].map(async path=>[path,await toData(await blobFrom(path))]))
+ for(let [path,data] of pairs)source=source.split('"'+path+'"').join('"'+data+'"')
+ return new Blob([source],{type:'text/html;charset=utf-8'})
+}
+function sharing(){
+ const allowShare=!!navigator.canShare&&typeof File!=='undefined'&&navigator.canShare({files:[new File(['case'],'Tic-Tac-Brief.pdf',{type:'application/pdf'})]})
+ dialog('Share this investigation','<p>Send the six-page PDF for easy reading on a phone. The interactive file includes the Navy footage and works offline in a browser.</p>'+
+ (allowShare?'<button class="dialogOpt" id="sendPdf">'+icon('share')+'<span><strong>Share PDF</strong><small>Choose a person or app on this device</small></span></button>':'')+
+ '<button class="dialogOpt" id="getPdf">'+icon('doc')+'<span><strong>Save PDF brief</strong><small>6 pages · under 1 MB · source links</small></span></button>'+
+ (standalone?'<p>To pass along the full investigation, attach this HTML file. Open it in a browser with JavaScript enabled.</p>':'<button class="dialogOpt" id="getHtml">'+icon('web')+'<span><strong>Save interactive file</strong><small>Single HTML · about 10 MB · includes video</small></span></button><p>Anyone with the link can open the hosted page. Some messaging apps block HTML attachments.</p>')+
+ '<small id="shareStatus" role="status"></small>')
+ const status=$('shareStatus')
+ const ready=blobFrom(FILES.pdf).then(b=>new File([b],'Tic-Tac-Brief.pdf',{type:'application/pdf'})).catch(()=>null)
+ if(allowShare){let b=$('sendPdf');b.disabled=true;ready.then(f=>{if(f){b.disabled=false;b.onclick=async()=>{try{await navigator.share({files:[f],title:'The Tic Tac encounter'})}catch(e){if(e.name!=='AbortError')status.textContent='Use Save PDF and attach the file instead.'}}}})}
+ $('getPdf').onclick=async()=>{const f=await ready;if(f){save(f,f.name);status.textContent='PDF prepared. You can attach the saved file.'}else status.textContent='Could not load the PDF. Reload and try again.'}
+ if(!standalone)$('getHtml').onclick=async e=>{const b=e.currentTarget;b.disabled=true;status.textContent='Packing the clip and case materials…'
+  try{save(await prepareOffline(),'Tic-Tac-Case.html');status.textContent='File prepared. Open the saved HTML in a browser.'}
+  catch{status.textContent='The download could not be prepared. Check your connection and try again.'}finally{b.disabled=false}}
+}
+all('[data-share]').forEach(b=>b.onclick=sharing)
+
+</script></body></html>
